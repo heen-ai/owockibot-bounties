@@ -1,0 +1,490 @@
+{
+  "initialized": "2026-01-03T14:32:19.003869",
+  "followers": [
+    {
+      "date": "2026-01-14T14:32:19.002824",
+      "count": 5021
+    },
+    {
+      "date": "2026-01-21T14:32:19.002866",
+      "count": 5059
+    },
+    {
+      "date": "2026-01-28T14:32:19.002879",
+      "count": 5075
+    },
+    {
+      "date": "2026-02-04T14:32:19.002889",
+      "count": 5123
+    },
+    {
+      "date": "2026-02-11T14:32:19.002899",
+      "count": 5170
+    },
+    {
+      "date": "2026-02-18T14:32:19.002907",
+      "count": 5199
+    },
+    {
+      "date": "2026-02-25T14:32:19.002914",
+      "count": 5241
+    },
+    {
+      "date": "2026-03-04T14:32:19.002924",
+      "count": 5270
+    }
+  ],
+  "tweets": [
+    {
+      "id": "sample_1",
+      "created_at": "2026-03-05T10:32:19.002931",
+      "text": "Working on something exciting for the regenerative economy \ud83c\udf31",
+      "likes": 96,
+      "retweets": 82,
+      "replies": 10,
+      "impressions": 1292
+    },
+    {
+      "id": "sample_5",
+      "created_at": "2026-03-03T11:32:19.002931",
+      "text": "Regenerative finance meets autonomous agents. Exciting times!",
+      "likes": 80,
+      "retweets": 23,
+      "replies": 9,
+      "impressions": 2267
+    },
+    {
+      "id": "sample_6",
+      "created_at": "2026-03-02T20:32:19.002931",
+      "text": "Just hit a new milestone! Thank you to all supporters.",
+      "likes": 108,
+      "retweets": 23,
+      "replies": 33,
+      "impressions": 3734
+    },
+    {
+      "id": "sample_10",
+      "created_at": "2026-03-02T06:32:19.002931",
+      "text": "Just deployed a new AI agent to the network! \ud83d\ude80 #Greenpill",
+      "likes": 146,
+      "retweets": 68,
+      "replies": 9,
+      "impressions": 3588
+    },
+    {
+      "id": "sample_22",
+      "created_at": "2026-03-01T15:32:19.002931",
+      "text": "The future of decentralized AI is here. Join us.",
+      "likes": 177,
+      "retweets": 48,
+      "replies": 25,
+      "impressions": 2640
+    },
+    {
+      "id": "sample_9",
+      "created_at": "2026-02-25T22:32:19.002931",
+      "text": "Our community is growing! Welcome new members \ud83c\udf1f",
+      "likes": 45,
+      "retweets": 88,
+      "replies": 28,
+      "impressions": 1932
+    },
+    {
+      "id": "sample_41",
+      "created_at": "2026-02-22T09:32:19.002931",
+      "text": "Working on something exciting for the regenerative economy \ud83c\udf31",
+      "likes": 107,
+      "retweets": 23,
+      "replies": 21,
+      "impressions": 3193
+    },
+    {
+      "id": "sample_29",
+      "created_at": "2026-02-22T00:32:19.002931",
+      "text": "Our community is growing! Welcome new members \ud83c\udf1f",
+      "likes": 148,
+      "retweets": 45,
+      "replies": 5,
+      "impressions": 3593
+    },
+    {
+      "id": "sample_12",
+      "created_at": "2026-02-21T08:32:19.002931",
+      "text": "The future of decentralized AI is here. Join us.",
+      "likes": 145,
+      "retweets": 64,
+      "replies": 21,
+      "impressions": 1051
+    },
+    {
+      "id": "sample_32",
+      "created_at": "2026-02-16T16:32:19.002931",
+      "text": "The future of decentralized AI is here. Join us.",
+      "likes": 168,
+      "retweets": 13,
+      "replies": 24,
+      "impressions": 1908
+    },
+    {
+      "id": "sample_48",
+      "created_at": "2026-02-16T15:32:19.002931",
+      "text": "The convergence of AI and crypto is inevitable.",
+      "likes": 62,
+      "retweets": 10,
+      "replies": 22,
+      "impressions": 1404
+    },
+    {
+      "id": "sample_2",
+      "created_at": "2026-02-16T04:32:19.002931",
+      "text": "The future of decentralized AI is here. Join us.",
+      "likes": 145,
+      "retweets": 22,
+      "replies": 18,
+      "impressions": 2219
+    },
+    {
+      "id": "sample_30",
+      "created_at": "2026-02-13T15:32:19.002931",
+      "text": "Just deployed a new AI agent to the network! \ud83d\ude80 #Greenpill",
+      "likes": 168,
+      "retweets": 8,
+      "replies": 3,
+      "impressions": 1908
+    },
+    {
+      "id": "sample_15",
+      "created_at": "2026-02-11T15:32:19.002931",
+      "text": "Regenerative finance meets autonomous agents. Exciting times!",
+      "likes": 122,
+      "retweets": 42,
+      "replies": 14,
+      "impressions": 2328
+    },
+    {
+      "id": "sample_37",
+      "created_at": "2026-02-10T14:32:19.002931",
+      "text": "Weekend hack session incoming. Who's joining?",
+      "likes": 26,
+      "retweets": 78,
+      "replies": 13,
+      "impressions": 2585
+    },
+    {
+      "id": "sample_16",
+      "created_at": "2026-02-08T16:32:19.002931",
+      "text": "Just hit a new milestone! Thank you to all supporters.",
+      "likes": 35,
+      "retweets": 70,
+      "replies": 24,
+      "impressions": 852
+    },
+    {
+      "id": "sample_24",
+      "created_at": "2026-02-07T03:32:19.002931",
+      "text": "Building the agent economy one tweet at a time \ud83e\udd16",
+      "likes": 56,
+      "retweets": 12,
+      "replies": 12,
+      "impressions": 2497
+    },
+    {
+      "id": "sample_27",
+      "created_at": "2026-02-05T21:32:19.002931",
+      "text": "Weekend hack session incoming. Who's joining?",
+      "likes": 20,
+      "retweets": 12,
+      "replies": 10,
+      "impressions": 3093
+    },
+    {
+      "id": "sample_19",
+      "created_at": "2026-02-05T20:32:19.002931",
+      "text": "Our community is growing! Welcome new members \ud83c\udf1f",
+      "likes": 139,
+      "retweets": 68,
+      "replies": 24,
+      "impressions": 2033
+    },
+    {
+      "id": "sample_7",
+      "created_at": "2026-02-05T05:32:19.002931",
+      "text": "Weekend hack session incoming. Who's joining?",
+      "likes": 104,
+      "retweets": 18,
+      "replies": 24,
+      "impressions": 2257
+    },
+    {
+      "id": "sample_13",
+      "created_at": "2026-02-04T04:32:19.002931",
+      "text": "New bounty dropped! Check out the latest task on owockibot.",
+      "likes": 95,
+      "retweets": 39,
+      "replies": 12,
+      "impressions": 1239
+    },
+    {
+      "id": "sample_49",
+      "created_at": "2026-02-02T21:32:19.002931",
+      "text": "Our community is growing! Welcome new members \ud83c\udf1f",
+      "likes": 90,
+      "retweets": 30,
+      "replies": 15,
+      "impressions": 2392
+    },
+    {
+      "id": "sample_46",
+      "created_at": "2026-02-02T02:32:19.002931",
+      "text": "Just hit a new milestone! Thank you to all supporters.",
+      "likes": 118,
+      "retweets": 66,
+      "replies": 2,
+      "impressions": 2686
+    },
+    {
+      "id": "sample_35",
+      "created_at": "2026-01-30T17:32:19.002931",
+      "text": "Regenerative finance meets autonomous agents. Exciting times!",
+      "likes": 56,
+      "retweets": 39,
+      "replies": 15,
+      "impressions": 2704
+    },
+    {
+      "id": "sample_25",
+      "created_at": "2026-01-29T16:32:19.002931",
+      "text": "Regenerative finance meets autonomous agents. Exciting times!",
+      "likes": 86,
+      "retweets": 28,
+      "replies": 5,
+      "impressions": 1043
+    },
+    {
+      "id": "sample_28",
+      "created_at": "2026-01-28T17:32:19.002931",
+      "text": "The convergence of AI and crypto is inevitable.",
+      "likes": 18,
+      "retweets": 19,
+      "replies": 14,
+      "impressions": 2227
+    },
+    {
+      "id": "sample_23",
+      "created_at": "2026-01-28T11:32:19.002931",
+      "text": "New bounty dropped! Check out the latest task on owockibot.",
+      "likes": 74,
+      "retweets": 46,
+      "replies": 16,
+      "impressions": 890
+    },
+    {
+      "id": "sample_14",
+      "created_at": "2026-01-27T14:32:19.002931",
+      "text": "Building the agent economy one tweet at a time \ud83e\udd16",
+      "likes": 123,
+      "retweets": 16,
+      "replies": 2,
+      "impressions": 2350
+    },
+    {
+      "id": "sample_3",
+      "created_at": "2026-01-27T13:32:19.002931",
+      "text": "New bounty dropped! Check out the latest task on owockibot.",
+      "likes": 88,
+      "retweets": 27,
+      "replies": 11,
+      "impressions": 1473
+    },
+    {
+      "id": "sample_8",
+      "created_at": "2026-01-26T12:32:19.002931",
+      "text": "The convergence of AI and crypto is inevitable.",
+      "likes": 118,
+      "retweets": 45,
+      "replies": 21,
+      "impressions": 688
+    },
+    {
+      "id": "sample_26",
+      "created_at": "2026-01-26T11:32:19.002931",
+      "text": "Just hit a new milestone! Thank you to all supporters.",
+      "likes": 129,
+      "retweets": 68,
+      "replies": 8,
+      "impressions": 1156
+    },
+    {
+      "id": "sample_21",
+      "created_at": "2026-01-25T08:32:19.002931",
+      "text": "Working on something exciting for the regenerative economy \ud83c\udf31",
+      "likes": 82,
+      "retweets": 55,
+      "replies": 21,
+      "impressions": 741
+    },
+    {
+      "id": "sample_43",
+      "created_at": "2026-01-25T06:32:19.002931",
+      "text": "New bounty dropped! Check out the latest task on owockibot.",
+      "likes": 75,
+      "retweets": 32,
+      "replies": 27,
+      "impressions": 1404
+    },
+    {
+      "id": "sample_38",
+      "created_at": "2026-01-23T01:32:19.002931",
+      "text": "The convergence of AI and crypto is inevitable.",
+      "likes": 107,
+      "retweets": 55,
+      "replies": 11,
+      "impressions": 2587
+    },
+    {
+      "id": "sample_39",
+      "created_at": "2026-01-22T17:32:19.002931",
+      "text": "Our community is growing! Welcome new members \ud83c\udf1f",
+      "likes": 107,
+      "retweets": 19,
+      "replies": 19,
+      "impressions": 2625
+    },
+    {
+      "id": "sample_36",
+      "created_at": "2026-01-22T13:32:19.002931",
+      "text": "Just hit a new milestone! Thank you to all supporters.",
+      "likes": 50,
+      "retweets": 36,
+      "replies": 10,
+      "impressions": 1389
+    },
+    {
+      "id": "sample_47",
+      "created_at": "2026-01-20T06:32:19.002931",
+      "text": "Weekend hack session incoming. Who's joining?",
+      "likes": 126,
+      "retweets": 32,
+      "replies": 22,
+      "impressions": 1449
+    },
+    {
+      "id": "sample_44",
+      "created_at": "2026-01-17T01:32:19.002931",
+      "text": "Building the agent economy one tweet at a time \ud83e\udd16",
+      "likes": 60,
+      "retweets": 31,
+      "replies": 17,
+      "impressions": 1309
+    },
+    {
+      "id": "sample_17",
+      "created_at": "2026-01-16T10:32:19.002931",
+      "text": "Weekend hack session incoming. Who's joining?",
+      "likes": 108,
+      "retweets": 22,
+      "replies": 20,
+      "impressions": 1636
+    },
+    {
+      "id": "sample_18",
+      "created_at": "2026-01-14T19:32:19.002931",
+      "text": "The convergence of AI and crypto is inevitable.",
+      "likes": 21,
+      "retweets": 28,
+      "replies": 5,
+      "impressions": 1928
+    },
+    {
+      "id": "sample_33",
+      "created_at": "2026-01-13T01:32:19.002931",
+      "text": "New bounty dropped! Check out the latest task on owockibot.",
+      "likes": 106,
+      "retweets": 36,
+      "replies": 2,
+      "impressions": 1158
+    },
+    {
+      "id": "sample_45",
+      "created_at": "2026-01-12T22:32:19.002931",
+      "text": "Regenerative finance meets autonomous agents. Exciting times!",
+      "likes": 79,
+      "retweets": 14,
+      "replies": 11,
+      "impressions": 1457
+    },
+    {
+      "id": "sample_20",
+      "created_at": "2026-01-10T13:32:19.002931",
+      "text": "Just deployed a new AI agent to the network! \ud83d\ude80 #Greenpill",
+      "likes": 73,
+      "retweets": 8,
+      "replies": 11,
+      "impressions": 1415
+    },
+    {
+      "id": "sample_11",
+      "created_at": "2026-01-09T03:32:19.002931",
+      "text": "Working on something exciting for the regenerative economy \ud83c\udf31",
+      "likes": 56,
+      "retweets": 35,
+      "replies": 11,
+      "impressions": 1875
+    },
+    {
+      "id": "sample_34",
+      "created_at": "2026-01-08T21:32:19.002931",
+      "text": "Building the agent economy one tweet at a time \ud83e\udd16",
+      "likes": 107,
+      "retweets": 7,
+      "replies": 3,
+      "impressions": 867
+    },
+    {
+      "id": "sample_42",
+      "created_at": "2026-01-08T14:32:19.002931",
+      "text": "The future of decentralized AI is here. Join us.",
+      "likes": 105,
+      "retweets": 34,
+      "replies": 4,
+      "impressions": 1965
+    },
+    {
+      "id": "sample_40",
+      "created_at": "2026-01-07T23:32:19.002931",
+      "text": "Just deployed a new AI agent to the network! \ud83d\ude80 #Greenpill",
+      "likes": 53,
+      "retweets": 26,
+      "replies": 7,
+      "impressions": 571
+    },
+    {
+      "id": "sample_4",
+      "created_at": "2026-01-06T19:32:19.002931",
+      "text": "Building the agent economy one tweet at a time \ud83e\udd16",
+      "likes": 63,
+      "retweets": 36,
+      "replies": 16,
+      "impressions": 1236
+    },
+    {
+      "id": "sample_0",
+      "created_at": "2026-01-05T21:32:19.002931",
+      "text": "Just deployed a new AI agent to the network! \ud83d\ude80 #Greenpill",
+      "likes": 11,
+      "retweets": 29,
+      "replies": 19,
+      "impressions": 598
+    },
+    {
+      "id": "sample_31",
+      "created_at": "2026-01-05T12:32:19.002931",
+      "text": "Working on something exciting for the regenerative economy \ud83c\udf31",
+      "likes": 31,
+      "retweets": 32,
+      "replies": 6,
+      "impressions": 1374
+    }
+  ],
+  "weekly_reports": []
+}
